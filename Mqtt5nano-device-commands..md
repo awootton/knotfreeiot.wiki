@@ -5,9 +5,16 @@ Note that the 'unlock' icon, 🔓, means that the command does not require encry
 
 ```help``` returns this list from your device which might be different depending on the version. Applications (eg thermometer, scroller, etc) will have additional commands. It is easy to add your own commands (see this wiki). 
 
-The commands are available in a Serial Monitor/Terminal (which never requires encryption), on the local wifi network by HTTP, by HTTP at knotfree.net, and also via MQTT5. The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space.
+The commands are available:
 
-Here is an example of a 'device' that takes commands over the web. [http://get-unix-time.knotfree.net/help](http://get-unix-time.knotfree.net/get/short/name) Note that it's commands are different since it's not from mqtt5nano.(it's in Go and not C++)
+1. In a Serial Monitor/Terminal (which never requires encryption).
+2. On the local wifi network by HTTP eg yourthinglongname.knotfree.net
+3. By HTTP at knotfree.net eg yourthing.local.
+4. Via MQTT where the Topic Name is the long name of the device.
+
+The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space.
+
+Here is an example of a 'device' that takes commands over the web. [http://get-unix-time.knotfree.net/get/short/name](http://get-unix-time.knotfree.net/get/short/name) or [http://get-unix-time.knotfree.net/help](http://get-unix-time.knotfree.net/help) Note that its commands are different since it's not from mqtt5nano. (It's in Go and not C++)
 
 ### [favicon.ico] shortest png in the world🔓
 
@@ -35,7 +42,7 @@ Every 'thing' you have running on your wifi has a short name and these short nam
 5) scroller.local
 6) LS710DA81.local
 ```
-Items 1 to 4 are thermometers. The scroller is a scrolling display (see [http](https://wootton.substack.com/)
+Items 1 to 4 are thermometers. The scroller is a scrolling display (see [my substack](https://wootton.substack.com/)
 The other two are printers that have web pages showing their status. (bet you always wondered how that works 😊)
 
 ### [get long name] long name is unique over the world.🔓
@@ -139,15 +146,13 @@ Note that since there are two commands with the name 'status' they both run.
 This returns diagnostic information about the wifi connection. eg;
 ```
 wifi-connected:true MDNS:true ssid:woot2 pass:******* short-name:demotemp ip-addr:192.168.86.37
-``Note that since there are two commands with the name 'status' they both run. `
+```
+Note that since there are two commands with the name 'status' they both run. `
 
 ### [uptime] time since last reboot.
 
 Returns an elapses time in the format hours minutes:seconds. eg. ```1 hours 45:44```
 
 ### [version] mqtt5nano version
-
-Returns ```v0.5.0 mqtt5nano``` or whatever the version is.
-
 
 Returns the version of mqtt5nano on the device. eg ```v0.5.0 mqtt5nano```
