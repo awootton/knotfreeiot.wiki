@@ -90,38 +90,38 @@ Returns the number of commands processed.
 
 ### [set admin password] +1 the passphrase for admin access.
 
-The +1 means that the command needs an additional word.
 This will set the admin public key that your phone will be using to encrypt commands. It also computes the private key but then forgets it.
-
+(The +1 means that the command needs an additional word. Normally used at setup. If used in the console you may have to restart the device by unplugging it)
 ### [set device password] +1 the passphrase for this device.
 
 This will set the public key and the private key for the device. The private key is hidden but the pubic key can be retrieved with ```get pubk```
 
-(The +1 means that the command needs an additional word. Normally used at setup. If used in the console you may have to reboot the device by unplugging it)
+(The +1 means that the command needs an additional word. Normally used at setup. If used in the console you may have to restart the device by unplugging it)
 
 ### [set long name] +1 set long name is unique over the world
 
 This will set the 'long name' that will also be the start of the URL for accessing your device over the web. It can _only_ be lowercase, numbers and '-'. It can't match anyone else so make it long, personal, and uique. It's going to be like a DNS name except free and only machines will use it.
-
+(The +1 means that the command needs an additional word. Normally used at setup. If used in the console you may have to restart the device by unplugging it)
 ### [set pass] +1 set WiFi pass
 
-Provide the for your wifi.
+Provide the password to your wifi.
 
 ### [set short name] +1 the '.local.' name.
 
 This will be the short name that will be like the DNS, or domain name, for your thing on your local wifi network. It isn't used now but it enables 'local only mode' which is where your IOT devices don't use the cloud or the knotfree server. Google Chrome threw a wrench in that but it's coming soon. This name can only be lowercase, numbers, and '-'
-
+(The +1 means that the command needs an additional word. Normally used at setup. If used in the console you may have to restart the device by unplugging it)
 ### [set time] +1 adjust the clock as necessary. Not safe.
 
 There's no need to do this. If you get it wrong then all the encryption becomes broken until the device is restarted.
 
 ### [set token] +1 set access token
 
-This is the access token which use for access to the knotfree.net server. 
+This is the access token which your device needs for access to the knotfree.net server. Get one at knotfree.net. Get better ones by following me on [Twitter](https://twitter.com/alan_t_wootton) or even better ones by following me on [Substack](https://wootton.substack.com/)
+Replacing soon to be expired tokens can be done from the from the app at knotfree.net
 
 ### [set wifi] +1 set WiFi name
 
-
+Set the name of your wifi. 
 
 ### [settings erase] +1 erase all the settings with code KILLMENOW
 
@@ -131,17 +131,23 @@ For when you want to start all over again from scratch. If you do this then you 
 
 This return diagnostic information about the mqtt connection. eg.
 ```
-
+admin hint:3v9teOO_ admin public key:3v9teOO_okv-6jiQzNVcOPXLGfAxT2E70pQwC-7eoHo public key:iP8H8BJAvNsac3rI2SFXvGiHmDqZV3vxFFLEWE-8bnE long name:demo-small-window-allow-should-engine token:{"exp":1682731103,"iss":"_9sh","jti":"r7vpi15lz2l2oa6jjafj9asd","in":152,"out":152,"su":100,"co":4,"url":"knotfree.net"}
 ```
-dmin hint:3v9teOO_ admin public key:3v9teOO_okv-6jiQzNVcOPXLGfAxT2E70pQwC-7eoHo public key:iP8H8BJAvNsac3rI2SFXvGiHmDqZV3vxFFLEWE-8bnE long name:demo-small-window-allow-should-engine token:{"exp":1682731103,"iss":"_9sh","jti":"r7vpi15lz2l2oa6jjafj9asd","in":152,"out":152,"su":100,"co":4,"url":"knotfree.net"}
-
-wifi-connected:true MDNS:true ssid:woot2 pass:******* short-name:demotemp ip-addr:192.168.86.37
-
-
+Note that since there are two commands with the name 'status' they both run. 
 ### [status] WiFi status
+
+This returns diagnostic information about the wifi connection. eg;
+```
+wifi-connected:true MDNS:true ssid:woot2 pass:******* short-name:demotemp ip-addr:192.168.86.37
+``Note that since there are two commands with the name 'status' they both run. `
 
 ### [uptime] time since last reboot.
 
+Returns an elapses time in the format hours minutes:seconds. eg. ```1 hours 45:44```
+
 ### [version] mqtt5nano version
+
+Returns ```v0.5.0 mqtt5nano``` or whatever the version is.
+
 
 Returns the version of mqtt5nano on the device. eg ```v0.5.0 mqtt5nano```
