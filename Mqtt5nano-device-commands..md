@@ -8,8 +8,8 @@ Note that the 'unlock' icon, 🔓, means that the command does not require encry
 The commands are available:
 
 1. In a Serial Monitor/Terminal (which never requires encryption).
-2. On the local wifi network by HTTP eg yourthinglongname.knotfree.net
-3. By HTTP at knotfree.net eg yourthing.local.
+2. On the local wifi network by HTTP eg. http://yourthing.local./help
+3. By HTTP at knotfree.net eg. https://yourthinglongname.knotfree.net/help
 4. Via MQTT where the Topic Name is the long name of the device.
 
 The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space.
