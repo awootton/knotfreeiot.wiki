@@ -19,10 +19,13 @@ You will need 3 things. These were obtained when you built or set up your device
 Simply click on the 'Step 1: Enter long name' box and paste in the name.
 Then click on the 'Step 2: Admin password' box and paste in the password.
 
-It will now look like this: <img width="783" alt="PickACommandState" src="https://github.com/user-attachments/assets/2cda2ab0-72b3-47c5-a496-e6206d27eb9b">
+### It will now look like this: <img width="783" alt="PickACommandState" src="https://github.com/user-attachments/assets/2cda2ab0-72b3-47c5-a496-e6206d27eb9b">
 
 Click on the 'Pick a command' button and huge list of commands will pop up for you to choose from. 
 The only one interesting right how is '[get f] temperature in F🔓' so pick that. Note that the unlock icon (🔓) means that this command can be accessed without using a password. Yes, I know that looks like a lock but it's actually an **unlocked** lock. 
 
-Once that is done it looks like this: 
- 
+### Once that is done it looks like this: 
+<img width="789" alt="Thing-get-f" src="https://github.com/user-attachments/assets/0f8b489c-014f-4ce7-a339-90a663030820">
+
+Just press the 'get f' button to get the temperature.
+
