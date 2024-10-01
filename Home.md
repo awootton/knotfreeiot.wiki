@@ -2,6 +2,10 @@ Welcome to the knotfree.net wiki!
 
 knotfree.net is a tool to help hobbyists and sometimes other people to create 'things' that can be controlled by phone or computer.
 
+In order to obtain the best results for users knotfree is also handing out 'internet names' aka Domain Names on a provisional basis. These are  (or will be) usable in all the usual ways. ie email, web servers, etc and now IOT devices.
+
+Here is an example of an IOT thermometer that has a 'name'. [http://backyard-temp-9gMf97iNj5E.xyz/get/f](http://backyard-temp-9gMf97iNj5E.xyz/get/f)
+
 The things can be sent commands from:
 
 1. A Serial Monitor/Terminal (which never requires encryption).
@@ -13,7 +17,7 @@ The dashboard is at [knotfree.net](https://knotfree.net). It's very nearly free.
 
 The whole shebang is open source so, unlike other IOT providers anyone can see how it works. You could use it to create your own thing! 
 
-Visit me at [Twitter](https://twitter.com/alan_t_wootton)
+I tell an ongoing story about how to make the internet better at [Twitter](https://twitter.com/alan_t_wootton)
 
 Visit me at [substack](https://wootton.substack.com) I will have giveaways for subscribers.
 
