@@ -12,11 +12,9 @@ The commands accessible 6 by 6 methods:
 3. By HTTP at knotfree.net eg. https://yourthinglongname.knotfree.net/help
 4. Via MQTT where the Topic Name is the long name of the device. For example "yourthinglongname", or "a-thermometer-demo_iot".
 5. Via just the name of the thing. eg. http://a-thermometer-demo.iot/help if you own the name "a-thermometer-demo.iot", via knotfree.net for a penny AND you are using the knotfree dns server (149.28.250.163) or if ICANN suddenly approves my application. 
-6. Via just the name of the thing. eg. (https://backyard-temp-9gmf97inj5e.xyz/help)[http://[backyard-temp-9gmf97inj5e.xyz/help] if you own the name "backyard-temp-9gmf97inj5e.xyz",from squarespace.com for $20.
+6. Via just the name of the thing. eg. (http://a-thermometer-demo.xyz/help)[http://[a-thermometer-demo.xyz/help] if you own the name "a-thermometer-demo.xyz",from squarespace.com for $20.
 
-The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space. as in http://backyard-temp-9gmf97inj5e.xyz/get/c
-
-Here is an example of a 'device' that takes commands over the web. [http://a-thermometer-demo.knotfree.net/get/short/name](http://a-thermometer-demo.knotfree.net/get/short/name) or [http://a-thermometer-demo.knotfree.net/help](http://a-thermometer-demo.knotfree.net/help) Note that its commands are different since it's not from mqtt5nano. (It's in Go and not C++)
+The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space. as in http://a-thermometer-demo.xyz/get/c
 
 ### [favicon.ico] shortest png in the world🔓
 
