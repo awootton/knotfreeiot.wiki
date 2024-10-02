@@ -5,16 +5,18 @@ Note that the 'unlock' icon, 🔓, means that the command does not require encry
 
 ```help``` returns this list from your device which might be different depending on the version. Applications (eg thermometer, scroller, etc) will have additional commands. It is easy to add your own commands (see this wiki). 
 
-The commands are available:
+The commands accessible 6 by 6 methods:
 
-1. In a Serial Monitor/Terminal (which never requires encryption).
+1. In a Serial Monitor/Terminal (which never requires encryption) when connected by usb.
 2. On the local wifi network by HTTP eg. http://yourthing.local./help
 3. By HTTP at knotfree.net eg. https://yourthinglongname.knotfree.net/help
-4. Via MQTT where the Topic Name is the long name of the device.
+4. Via MQTT where the Topic Name is the long name of the device. For example "yourthinglongname", or "a-thermometer-demo_iot".
+5. Via just the name of the thing. eg. https://a-thermometer-demo.iot/help if you own the name "a-thermometer-demo.iot", via knotfree.net for a penny AND you are using the knotfree dns server (149.28.250.163) or if ICANN suddenly approves my application. 
+6. Via just the name of the thing. eg. https://[backyard-temp-9gmf97inj5e.xyz](http://[backyard-temp-9gmf97inj5e.xyz](http://backyard-temp-9gmf97inj5e.xyz/)/)/help if you own the name "backyard-temp-9gmf97inj5e.xyz",from squarespace.com for $20.
 
 The HTTP versions of the commands work in any browser but the encrypted commands are impossible to type by hand. In the browser a '/' is used between the words in a command instead of a space.
 
-Here is an example of a 'device' that takes commands over the web. [http://get-unix-time.knotfree.net/get/short/name](http://get-unix-time.knotfree.net/get/short/name) or [http://get-unix-time.knotfree.net/help](http://get-unix-time.knotfree.net/help) Note that its commands are different since it's not from mqtt5nano. (It's in Go and not C++)
+Here is an example of a 'device' that takes commands over the web. [http://a-thermometer-demo.knotfree.net/get/short/name](http://a-thermometer-demo.knotfree.net/get/short/name) or [http://a-thermometer-demo.knotfree.net/help](http://a-thermometer-demo.knotfree.net/help) Note that its commands are different since it's not from mqtt5nano. (It's in Go and not C++)
 
 ### [favicon.ico] shortest png in the world🔓
 
