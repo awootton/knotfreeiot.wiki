@@ -4,7 +4,7 @@ knotfree.net is a tool to help hobbyists and sometimes other people to create 't
 
 In order to obtain the best results for users knotfree is also handing out 'internet names' aka Domain Names on a provisional basis. These are  (or will be) usable in all the usual ways. ie email, web servers, etc and now IOT devices.
 
-Here is an example of an IOT thermometer that has a 'name'. [http://backyard-temp-9gMf97iNj5E.xyz/get/f](http://backyard-temp-9gMf97iNj5E.xyz/get/f)
+Here is an example of an IOT thermometer that has a 'name'. [http://a-thermometer-demo.xyz/get/f](http://a-thermometer-demo.xyz/get/f)
 
 The things can be sent commands from:
 
