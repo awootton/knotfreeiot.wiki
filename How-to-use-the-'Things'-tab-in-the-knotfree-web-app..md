@@ -46,6 +46,6 @@ One can use the 'Names' tab in the knotfree [webapp](https://knotfree.net) to 'o
 Then,
 if one is using knotfree (149.28.250.163) as a dns provider (instructions elsewhere), or if the powers that be approve the .iot names for public use then one can access this thermometer directly by name. eg [http://a-thermometer-demo.iot/get/f](http://a-thermometer-demo.iot/get/f). 
 
-Please sign the petition to make iot names available (coming soon).
+Please sign [the petition](https://chng.it/YMmpHyjYwQ) to make iot names available.
 
 
