@@ -52,4 +52,4 @@ Voilà!
 <img width="504" alt="names-done" src="https://github.com/user-attachments/assets/e80d66a1-2220-408b-8e14-4ecce750209f">
 
 
-[*] These are provisional names yet to be approved by the powers that be (ICANN). For now they only work with the knotfree DNS. Sign the petition! 
+[*] These are provisional names yet to be approved by the powers that be (ICANN). For now they only work with the knotfree DNS. Please [sign the petition](https://chng.it/YMmpHyjYwQ)! 
